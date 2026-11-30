@@ -1,16 +1,16 @@
 Thames Path Update Log
-Date: 2026-11-23
+Date: 2026-11-30
 Status: OK
 Rows: 11
 
-  [active] Osney Bridge towpath diversion Oxford
+  [active] Osney Bridge diversion Oxford
   [active] Marsh Lock footbridge closure Henley
   [active] Sandford Footbridge closure
-  [intermittent] Abingdon Weir walkway intermittent closure
+  [active] Abingdon Weir walkway diversion
   [active] Temple Footbridge closure Hurley
-  [active] Bridge 142 closure Runnymede Egham
-  [active] Bell Weir Lock diversion Runnymede
-  [active] Streatley Goring towpath diversion
+  [active] Bridge 142 closure Egham
+  [active] Bell Weir Lock refurbishment diversion
+  [active] Streatley-Goring towpath diversion
   [active] Penton Hook Island closure
   [active] Ten Foot Bridge closure Faringdon
   [active] Brentford Grand Union Canal disruption
